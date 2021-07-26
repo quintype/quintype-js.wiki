@@ -8,7 +8,7 @@ Focus points are particularly useful for responsive layouts and to make sure the
 
 After you upload an image, you can click anywhere on that image to define a Focus Point for that image. Focus Point ensures that when an image gets cropped to different sizes, the set Focus Point will always be in the viewport.To remove the Focus Point applied to an image, click the Clear Focus Point button. By default, there is no focus point to be applied.
 
-![story api](https://thumbor-stg.assettype.com/malibu/2021-07/3eb20512-991f-4acf-9221-7d3bd197a586/story_api.gif)
+![story-api](https://thumbor-stg.assettype.com/malibu/2021-07/3eb20512-991f-4acf-9221-7d3bd197a586/story_api.gif)
 
 Once you set the Focus Point, in the story API we can see the image metadata which contains the `focus-point` in an array format. 
 
